@@ -104,6 +104,13 @@ button {
   letter-spacing: -0.02em;
 }
 
+.brand-logo {
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
+  display: block;
+}
+
 .brand-mark {
   width: 32px;
   height: 32px;
